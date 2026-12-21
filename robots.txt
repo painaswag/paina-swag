@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://painaswag.github.io/paina-swag/sitemap.xml
